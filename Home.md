@@ -1,1 +1,1 @@
-Welcome to the SourcePointDebugging wiki! I have not got around to actually documenting this yet. I promise I will in the future! Please be patient with me.
+Welcome to the SourcePoint Debugging wiki! Here is where you can find instructions on debugging the Secure Kernel with SourcePoint. I have not got around to actually documenting this yet. I promise I will in the future! Please be patient with me.
